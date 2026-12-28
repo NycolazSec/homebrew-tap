@@ -5,21 +5,21 @@
 class Tcpcat < Formula
   desc "Checks what your servers expose, explains it with an offline AI, proves fixes"
   homepage "https://tcpcat.io"
-  version "1.15.0"
+  version "1.15.1"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/NycolazSec/tcpcat/releases/download/v1.15.0/tcpcat_1.15.0_darwin_amd64.tar.gz"
-      sha256 "61976171bb81e767573486b22fae25a8418a974dae67234fe5929748ff027e49"
+      url "https://github.com/NycolazSec/tcpcat/releases/download/v1.15.1/tcpcat_1.15.1_darwin_amd64.tar.gz"
+      sha256 "7a4260485d6610e69c7d3c4d18fd606534e45337c9de069868ea34bf00aaf82e"
 
       define_method(:install) do
         bin.install "tcpcat"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/NycolazSec/tcpcat/releases/download/v1.15.0/tcpcat_1.15.0_darwin_arm64.tar.gz"
-      sha256 "a4be17ac7461a4d1399ef063ca2d36cf2aad2ea282dd4d3b5b62884f701a830a"
+      url "https://github.com/NycolazSec/tcpcat/releases/download/v1.15.1/tcpcat_1.15.1_darwin_arm64.tar.gz"
+      sha256 "0a19f0bdafb1241a65410be03b1d03c39c25dd19523c6435e7f1641a575e1fbc"
 
       define_method(:install) do
         bin.install "tcpcat"
@@ -29,15 +29,15 @@ class Tcpcat < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NycolazSec/tcpcat/releases/download/v1.15.0/tcpcat_1.15.0_linux_amd64.tar.gz"
-      sha256 "a97bf26b5201e7edbfa0027273259e27d81d609951bd1b672ffd2e490398af9f"
+      url "https://github.com/NycolazSec/tcpcat/releases/download/v1.15.1/tcpcat_1.15.1_linux_amd64.tar.gz"
+      sha256 "be5e6414c778570ce0ebf8ca428f23b109e7a59a45b17cba46a117c8ec4b1be5"
       define_method(:install) do
         bin.install "tcpcat"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NycolazSec/tcpcat/releases/download/v1.15.0/tcpcat_1.15.0_linux_arm64.tar.gz"
-      sha256 "c59e22164b6bf2f905253e10a5eee86b3d9bfc7a2782aa940ae292361a15bddd"
+      url "https://github.com/NycolazSec/tcpcat/releases/download/v1.15.1/tcpcat_1.15.1_linux_arm64.tar.gz"
+      sha256 "413e00631ad5c4324664eaf88607d7690651abfcf9027f0ffc9e8d854e3a9747"
       define_method(:install) do
         bin.install "tcpcat"
       end
